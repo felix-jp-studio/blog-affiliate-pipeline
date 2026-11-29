@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-11-28T06:05:28.384Z",
+  "updatedAt": "2026-11-29T04:15:34.122Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -871,7 +871,7 @@
       "url": "https://sim-hikari-guide.com/articles/sim-fukukaisen-osusume",
       "mergedAt": "2026-08-03T02:27:04.533Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1194,7 +1194,7 @@
       "url": "https://sim-hikari-guide.com/articles/iijmio-kaituu-dekinai-fix",
       "mergedAt": "2026-08-09T04:28:39.421Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1661,7 +1661,7 @@
       "url": "https://sim-hikari-guide.com/articles/rakuten-mobile-esim-settei-tejun",
       "mergedAt": "2026-08-09T05:18:43.703Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1984,7 +1984,7 @@
       "url": "https://sim-hikari-guide.com/articles/tsushin-koteihi-minaoshi",
       "mergedAt": "2026-08-09T05:46:42.667Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2271,7 +2271,7 @@
       "url": "https://sim-hikari-guide.com/articles/sim-apn-settei-tejun",
       "mergedAt": "2026-08-09T05:57:06.502Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2900,7 +2900,7 @@
       "url": "https://sim-hikari-guide.com/articles/ahamo-oomori-option-fuyou",
       "mergedAt": "2026-09-02T02:38:18.395Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2917,7 +2917,7 @@
       "url": "https://sim-hikari-guide.com/articles/senior-smartphone-sim-hikaku-2026",
       "mergedAt": "2026-09-03T02:45:37.364Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2934,7 +2934,7 @@
       "url": "https://sim-hikari-guide.com/articles/hikari-router-henkou-houhou",
       "mergedAt": "2026-09-05T02:43:33.575Z",
       "indexed": false,
-      "lastInspectedAt": "2026-09-13T06:16:28.934Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -4294,7 +4294,7 @@
       "url": "https://sim-hikari-guide.com/articles/nuro-hikari-au-denki-setwari",
       "mergedAt": "2026-11-22T04:52:13.024Z",
       "indexed": false,
-      "lastInspectedAt": "2026-11-28T05:13:32.943Z",
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -4400,7 +4400,18 @@
       "slug": "home-router-speed-slow-kaizen",
       "url": "https://sim-hikari-guide.com/articles/home-router-speed-slow-kaizen",
       "mergedAt": "2026-11-28T06:05:28.382Z",
-      "indexed": false
+      "indexed": false,
+      "lastInspectedAt": "2026-11-29T04:14:18.901Z",
+      "inspection": {
+        "verdict": "NEUTRAL",
+        "coverageState": "URL が Google に認識されていません",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexed": false,
+        "source": "api"
+      }
     }
   ]
 }
