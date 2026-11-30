@@ -1,11 +1,11 @@
 {
   "cycleNumber": 8,
-  "lastRunAt": "2026-11-26T09:06:45.414Z",
+  "lastRunAt": "2026-11-30T09:36:18.047Z",
   "lastOutcome": "planned",
   "lastTaskId": "publisher-workspace-types",
   "paused": false,
   "metrics": {
-    "collectedAt": "2026-11-26T09:06:45.414Z",
+    "collectedAt": "2026-11-30T09:36:18.047Z",
     "backlogPending": 2,
     "backlogTotal": 10,
     "formatDriftFiles": 0,
