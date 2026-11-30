@@ -441,6 +441,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "tethering-settei-houhou-sim",
         label: "テザリング 設定 方法 格安SIMの手順",
       },
+      {
+        slug: "uq-mobile-povo-hikaku",
+        label: "UQモバイル povo 比較",
+      },
     ],
   },
   hikari: {
