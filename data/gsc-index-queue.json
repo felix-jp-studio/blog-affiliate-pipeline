@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-11-30T04:48:36.570Z",
+  "updatedAt": "2026-11-30T05:57:05.651Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4412,6 +4412,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "uq-mobile-povo-hikaku",
+      "url": "https://sim-hikari-guide.com/articles/uq-mobile-povo-hikaku",
+      "mergedAt": "2026-11-30T05:57:05.649Z",
+      "indexed": false
     }
   ]
 }
