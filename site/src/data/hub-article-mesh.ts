@@ -445,6 +445,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "uq-mobile-povo-hikaku",
         label: "UQモバイル povo 比較",
       },
+      {
+        slug: "esim-profile-sakujo-houhou",
+        label: "eSIM プロファイル 削除 方法の手順",
+      },
     ],
   },
   hikari: {
