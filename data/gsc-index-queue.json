@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-01T12:38:38.205Z",
+  "updatedAt": "2026-12-01T14:02:09.399Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4431,6 +4431,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-01T12:37:24.568Z"
+    },
+    {
+      "slug": "esim-profile-sakujo-houhou",
+      "url": "https://sim-hikari-guide.com/articles/esim-profile-sakujo-houhou",
+      "mergedAt": "2026-12-01T14:02:09.397Z",
+      "indexed": false
     }
   ]
 }
