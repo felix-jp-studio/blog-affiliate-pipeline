@@ -1,18 +1,14 @@
 {
-  "last_run": "2026-12-01",
-  "next_scheduled": "2026-12-02",
+  "last_run": "2026-12-03",
+  "next_scheduled": "2026-12-04",
   "week_id": "2026-W49",
-  "runs_this_week": 2,
+  "runs_this_week": 3,
   "type_counts": {
     "comparison": 1,
-    "howto": 1
+    "howto": 1,
+    "troubleshoot": 1
   },
   "history": [
-    {
-      "date": "2026-10-09",
-      "keywords": ["MNP ワンストップ 手順"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-10",
       "keywords": ["WiMAX 速度 遅い 改善"],
@@ -266,6 +262,11 @@
     {
       "date": "2026-12-01",
       "keywords": ["eSIM プロファイル 削除 方法"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "keywords": ["格安SIM データ通信 できない 対処"],
       "ok_count": 1
     }
   ]

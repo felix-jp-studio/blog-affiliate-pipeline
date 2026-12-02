@@ -917,6 +917,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "home-router-speed-slow-kaizen",
         label: "ホームルーター 速度 遅い 改善の原因と7つ…",
       },
+      {
+        slug: "sim-data-tsushin-dekinai-fix",
+        label: "格安SIM データ通信 できない 対処の原因…",
+      },
     ],
   },
   cost: {
