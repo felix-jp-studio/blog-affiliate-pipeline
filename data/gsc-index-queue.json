@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-02T18:51:18.801Z",
+  "updatedAt": "2026-12-02T19:55:48.153Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4449,6 +4449,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-02T18:50:03.463Z"
+    },
+    {
+      "slug": "sim-data-tsushin-dekinai-fix",
+      "url": "https://sim-hikari-guide.com/articles/sim-data-tsushin-dekinai-fix",
+      "mergedAt": "2026-12-02T19:55:48.152Z",
+      "indexed": false
     }
   ]
 }
