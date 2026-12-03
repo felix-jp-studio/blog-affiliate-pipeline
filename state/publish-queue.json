@@ -1,19 +1,14 @@
 {
-  "last_run": "2026-12-03",
-  "next_scheduled": "2026-12-04",
+  "last_run": "2026-12-04",
+  "next_scheduled": "2026-12-05",
   "week_id": "2026-W49",
-  "runs_this_week": 3,
+  "runs_this_week": 4,
   "type_counts": {
-    "comparison": 1,
+    "comparison": 2,
     "howto": 1,
     "troubleshoot": 1
   },
   "history": [
-    {
-      "date": "2026-10-10",
-      "keywords": ["WiMAX 速度 遅い 改善"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-11",
       "keywords": ["WiMAX 光回線 乗り換え 固定費"],
@@ -267,6 +262,11 @@
     {
       "date": "2026-12-03",
       "keywords": ["格安SIM データ通信 できない 対処"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "keywords": ["ahamo LINEMO UQ 比較"],
       "ok_count": 1
     }
   ]

@@ -449,6 +449,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "esim-profile-sakujo-houhou",
         label: "eSIM プロファイル 削除 方法の手順",
       },
+      {
+        slug: "ahamo-linemo-uq-hikaku",
+        label: "ahamo LINEMO UQ 比較",
+      },
     ],
   },
   hikari: {
