@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-03T22:33:30.964Z",
+  "updatedAt": "2026-12-03T23:33:20.733Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4466,6 +4466,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "ahamo-linemo-uq-hikaku",
+      "url": "https://sim-hikari-guide.com/articles/ahamo-linemo-uq-hikaku",
+      "mergedAt": "2026-12-03T23:33:20.732Z",
+      "indexed": false
     }
   ]
 }
