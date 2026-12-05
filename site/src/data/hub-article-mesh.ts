@@ -661,6 +661,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "wimax-kouji-fuyou-hikaku",
         label: "WiMAX 工事 不要 比較",
       },
+      {
+        slug: "hikari-kouji-nagare-junbi",
+        label: "光回線 工事 流れ 準備の手順",
+      },
     ],
   },
   trouble: {

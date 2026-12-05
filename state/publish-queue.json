@@ -1,19 +1,14 @@
 {
-  "last_run": "2026-12-04",
-  "next_scheduled": "2026-12-05",
+  "last_run": "2026-12-05",
+  "next_scheduled": "2026-12-06",
   "week_id": "2026-W49",
-  "runs_this_week": 4,
+  "runs_this_week": 5,
   "type_counts": {
     "comparison": 2,
-    "howto": 1,
+    "howto": 2,
     "troubleshoot": 1
   },
   "history": [
-    {
-      "date": "2026-10-11",
-      "keywords": ["WiMAX 光回線 乗り換え 固定費"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-12",
       "keywords": ["格安SIM 乗り換え MNP 比較"],
@@ -267,6 +262,11 @@
     {
       "date": "2026-12-04",
       "keywords": ["ahamo LINEMO UQ 比較"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "keywords": ["光回線 工事 流れ 準備"],
       "ok_count": 1
     }
   ]
