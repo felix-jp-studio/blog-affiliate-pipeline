@@ -453,6 +453,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "ahamo-linemo-uq-hikaku",
         label: "ahamo LINEMO UQ 比較",
       },
+      {
+        slug: "sim-10gb-yasui-hikaku",
+        label: "格安SIM 10GB 安い 比較",
+      },
     ],
   },
   hikari: {
