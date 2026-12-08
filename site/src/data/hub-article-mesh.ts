@@ -669,6 +669,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "hikari-kouji-nagare-junbi",
         label: "光回線 工事 流れ 準備の手順",
       },
+      {
+        slug: "softbank-hikari-moushikomi-tejun",
+        label: "ソフトバンク光 申し込み 手順の手順",
+      },
     ],
   },
   trouble: {
