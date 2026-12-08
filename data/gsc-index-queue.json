@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-08T08:50:59.114Z",
+  "updatedAt": "2026-12-08T09:41:42.999Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4519,6 +4519,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "softbank-hikari-moushikomi-tejun",
+      "url": "https://sim-hikari-guide.com/articles/softbank-hikari-moushikomi-tejun",
+      "mergedAt": "2026-12-08T09:41:42.997Z",
+      "indexed": false
     }
   ]
 }
