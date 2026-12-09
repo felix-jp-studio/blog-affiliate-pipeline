@@ -937,6 +937,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-data-tsushin-dekinai-fix",
         label: "格安SIM データ通信 できない 対処の原因…",
       },
+      {
+        slug: "sim-sms-okurenai-fix",
+        label: "格安SIM SMS 送れない 対処の原因と7…",
+      },
     ],
   },
   cost: {
