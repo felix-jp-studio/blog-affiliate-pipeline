@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-09T08:15:01.023Z",
+  "updatedAt": "2026-12-09T09:22:04.012Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4538,6 +4538,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-09T08:13:45.412Z"
+    },
+    {
+      "slug": "sim-sms-okurenai-fix",
+      "url": "https://sim-hikari-guide.com/articles/sim-sms-okurenai-fix",
+      "mergedAt": "2026-12-09T09:22:04.010Z",
+      "indexed": false
     }
   ]
 }
