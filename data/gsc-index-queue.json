@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-10T11:48:48.032Z",
+  "updatedAt": "2026-12-10T12:46:50.998Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4555,6 +4555,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "sim-30gb-osusume-hikaku",
+      "url": "https://sim-hikari-guide.com/articles/sim-30gb-osusume-hikaku",
+      "mergedAt": "2026-12-10T12:46:50.997Z",
+      "indexed": false
     }
   ]
 }
