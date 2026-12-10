@@ -1,19 +1,14 @@
 {
-  "last_run": "2026-12-09",
-  "next_scheduled": "2026-12-10",
+  "last_run": "2026-12-10",
+  "next_scheduled": "2026-12-11",
   "week_id": "2026-W50",
-  "runs_this_week": 3,
+  "runs_this_week": 4,
   "type_counts": {
-    "comparison": 1,
+    "comparison": 2,
     "howto": 1,
     "troubleshoot": 1
   },
   "history": [
-    {
-      "date": "2026-10-15",
-      "keywords": ["au セット割 光回線 格安SIM 比較"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-16",
       "keywords": ["格安SIM かけ放題 追加 方法"],
@@ -267,6 +262,11 @@
     {
       "date": "2026-12-09",
       "keywords": ["格安SIM SMS 送れない 対処"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "keywords": ["格安SIM 30GB おすすめ 比較"],
       "ok_count": 1
     }
   ]

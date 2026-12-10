@@ -457,6 +457,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-10gb-yasui-hikaku",
         label: "格安SIM 10GB 安い 比較",
       },
+      {
+        slug: "sim-30gb-osusume-hikaku",
+        label: "格安SIM 30GB おすすめ 比較",
+      },
     ],
   },
   hikari: {
