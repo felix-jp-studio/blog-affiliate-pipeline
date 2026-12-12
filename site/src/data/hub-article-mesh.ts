@@ -949,6 +949,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-sms-okurenai-fix",
         label: "格安SIM SMS 送れない 対処の原因と7…",
       },
+      {
+        slug: "sim-roaming-tsukaenai-fix",
+        label: "格安SIM ローミング 使えない 対処の原因…",
+      },
     ],
   },
   cost: {

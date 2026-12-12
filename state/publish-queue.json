@@ -1,19 +1,14 @@
 {
-  "last_run": "2026-12-11",
-  "next_scheduled": "2026-12-12",
+  "last_run": "2026-12-12",
+  "next_scheduled": "2026-12-13",
   "week_id": "2026-W50",
-  "runs_this_week": 5,
+  "runs_this_week": 6,
   "type_counts": {
     "comparison": 2,
     "howto": 2,
-    "troubleshoot": 1
+    "troubleshoot": 2
   },
   "history": [
-    {
-      "date": "2026-10-17",
-      "keywords": ["テザリング できない 格安SIM"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-18",
       "keywords": ["楽天モバイル 光回線 セット割 確認"],
@@ -267,6 +262,11 @@
     {
       "date": "2026-12-11",
       "keywords": ["ビッグローブ光 乗り換え 手順"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "keywords": ["格安SIM ローミング 使えない 対処"],
       "ok_count": 1
     }
   ]
