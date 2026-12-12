@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-12T12:43:58.517Z",
+  "updatedAt": "2026-12-12T13:32:31.745Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4591,6 +4591,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-12T12:42:43.731Z"
+    },
+    {
+      "slug": "sim-roaming-tsukaenai-fix",
+      "url": "https://sim-hikari-guide.com/articles/sim-roaming-tsukaenai-fix",
+      "mergedAt": "2026-12-12T13:32:31.744Z",
+      "indexed": false
     }
   ]
 }
