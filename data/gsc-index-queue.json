@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-13T10:32:31.788Z",
+  "updatedAt": "2026-12-14T11:17:14.103Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -871,7 +871,7 @@
       "url": "https://sim-hikari-guide.com/articles/sim-fukukaisen-osusume",
       "mergedAt": "2026-08-03T02:27:04.533Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1194,7 +1194,7 @@
       "url": "https://sim-hikari-guide.com/articles/iijmio-kaituu-dekinai-fix",
       "mergedAt": "2026-08-09T04:28:39.421Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1661,7 +1661,7 @@
       "url": "https://sim-hikari-guide.com/articles/rakuten-mobile-esim-settei-tejun",
       "mergedAt": "2026-08-09T05:18:43.703Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -1984,7 +1984,7 @@
       "url": "https://sim-hikari-guide.com/articles/tsushin-koteihi-minaoshi",
       "mergedAt": "2026-08-09T05:46:42.667Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2271,10 +2271,10 @@
       "url": "https://sim-hikari-guide.com/articles/sim-apn-settei-tejun",
       "mergedAt": "2026-08-09T05:57:06.502Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
+        "coverageState": "検出 - インデックス未登録",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2900,10 +2900,10 @@
       "url": "https://sim-hikari-guide.com/articles/ahamo-oomori-option-fuyou",
       "mergedAt": "2026-09-02T02:38:18.395Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
+        "coverageState": "検出 - インデックス未登録",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2917,10 +2917,10 @@
       "url": "https://sim-hikari-guide.com/articles/senior-smartphone-sim-hikaku-2026",
       "mergedAt": "2026-09-03T02:45:37.364Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
+        "coverageState": "検出 - インデックス未登録",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2934,7 +2934,7 @@
       "url": "https://sim-hikari-guide.com/articles/hikari-router-henkou-houhou",
       "mergedAt": "2026-09-05T02:43:33.575Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2951,7 +2951,7 @@
       "url": "https://sim-hikari-guide.com/articles/au-tsushin-denki-set",
       "mergedAt": "2026-09-06T02:40:29.689Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-05T04:55:41.452Z",
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -4561,18 +4561,19 @@
       "slug": "sim-30gb-osusume-hikaku",
       "url": "https://sim-hikari-guide.com/articles/sim-30gb-osusume-hikaku",
       "mergedAt": "2026-12-10T12:46:50.997Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-12-13T10:31:16.291Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-14T11:15:59.580Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-13T17:22:52Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-14T11:15:59.580Z"
     },
     {
       "slug": "biglobe-hikari-norikae-tejun",
