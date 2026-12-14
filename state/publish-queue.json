@@ -1,19 +1,12 @@
 {
-  "last_run": "2026-12-12",
-  "next_scheduled": "2026-12-13",
-  "week_id": "2026-W50",
-  "runs_this_week": 6,
+  "last_run": "2026-12-14",
+  "next_scheduled": "2026-12-15",
+  "week_id": "2026-W51",
+  "runs_this_week": 1,
   "type_counts": {
-    "comparison": 2,
-    "howto": 2,
-    "troubleshoot": 2
+    "comparison": 1
   },
   "history": [
-    {
-      "date": "2026-10-18",
-      "keywords": ["楽天モバイル 光回線 セット割 確認"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-19",
       "keywords": ["au スマートバリュー セット割 比較"],
@@ -267,6 +260,11 @@
     {
       "date": "2026-12-12",
       "keywords": ["格安SIM ローミング 使えない 対処"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-14",
+      "keywords": ["格安SIM 100GB 比較"],
       "ok_count": 1
     }
   ]
