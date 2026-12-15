@@ -685,6 +685,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "biglobe-hikari-norikae-tejun",
         label: "ビッグローブ光 乗り換え 手順の手順",
       },
+      {
+        slug: "docomo-hikari-norikae-tejun",
+        label: "ドコモ光 乗り換え 手順の手順",
+      },
     ],
   },
   trouble: {
