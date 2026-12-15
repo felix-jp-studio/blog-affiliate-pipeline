@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-15T17:20:07.397Z",
+  "updatedAt": "2026-12-15T18:12:27.443Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4629,6 +4629,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-15T17:18:51.967Z"
+    },
+    {
+      "slug": "docomo-hikari-norikae-tejun",
+      "url": "https://sim-hikari-guide.com/articles/docomo-hikari-norikae-tejun",
+      "mergedAt": "2026-12-15T18:12:27.442Z",
+      "indexed": false
     }
   ]
 }
