@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-17T03:45:02.346Z",
+  "updatedAt": "2026-12-17T04:31:20.654Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4649,6 +4649,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-16T10:26:44.426Z"
+    },
+    {
+      "slug": "hikari-router-tsunagaranai-fix",
+      "url": "https://sim-hikari-guide.com/articles/hikari-router-tsunagaranai-fix",
+      "mergedAt": "2026-12-17T04:31:20.653Z",
+      "indexed": false
     }
   ]
 }
