@@ -961,6 +961,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-roaming-tsukaenai-fix",
         label: "格安SIM ローミング 使えない 対処の原因…",
       },
+      {
+        slug: "hikari-router-tsunagaranai-fix",
+        label: "光回線 ルーター 繋がらない 対処の原因と7…",
+      },
     ],
   },
   cost: {

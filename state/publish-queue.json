@@ -1,18 +1,14 @@
 {
-  "last_run": "2026-12-16",
-  "next_scheduled": "2026-12-17",
+  "last_run": "2026-12-17",
+  "next_scheduled": "2026-12-18",
   "week_id": "2026-W51",
-  "runs_this_week": 2,
+  "runs_this_week": 3,
   "type_counts": {
     "comparison": 1,
-    "howto": 1
+    "howto": 1,
+    "troubleshoot": 1
   },
   "history": [
-    {
-      "date": "2026-10-20",
-      "keywords": ["NURO 光 申し込み 手順"],
-      "ok_count": 1
-    },
     {
       "date": "2026-10-21",
       "keywords": ["格安SIM 着信 できない 対処"],
@@ -266,6 +262,11 @@
     {
       "date": "2026-12-16",
       "keywords": ["ドコモ光 乗り換え 手順"],
+      "ok_count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "keywords": ["光回線 ルーター 繋がらない 対処"],
       "ok_count": 1
     }
   ]
