@@ -465,6 +465,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-100gb-hikaku",
         label: "格安SIM 100GB 比較",
       },
+      {
+        slug: "esim-sim-osusume-hikaku-2026",
+        label: "eSIM 格安SIM おすすめ 比較 2026",
+      },
     ],
   },
   hikari: {
