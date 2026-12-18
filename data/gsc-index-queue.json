@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-18T02:57:51.553Z",
+  "updatedAt": "2026-12-18T03:49:36.822Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4667,6 +4667,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-18T02:56:35.743Z"
+    },
+    {
+      "slug": "esim-sim-osusume-hikaku-2026",
+      "url": "https://sim-hikari-guide.com/articles/esim-sim-osusume-hikaku-2026",
+      "mergedAt": "2026-12-18T03:49:36.820Z",
+      "indexed": false
     }
   ]
 }
