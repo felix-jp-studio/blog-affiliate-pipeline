@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-19T02:53:58.010Z",
+  "updatedAt": "2026-12-19T03:45:19.279Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4684,6 +4684,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "mnp-towa-wakariyasuku-tejun",
+      "url": "https://sim-hikari-guide.com/articles/mnp-towa-wakariyasuku-tejun",
+      "mergedAt": "2026-12-19T03:45:19.277Z",
+      "indexed": false
     }
   ]
 }
