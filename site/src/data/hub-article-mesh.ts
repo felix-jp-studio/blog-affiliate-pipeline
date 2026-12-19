@@ -469,6 +469,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "esim-sim-osusume-hikaku-2026",
         label: "eSIM 格安SIM おすすめ 比較 2026",
       },
+      {
+        slug: "mnp-towa-wakariyasuku-tejun",
+        label: "MNP とは わかりやすく 手順の手順",
+      },
     ],
   },
   hikari: {
