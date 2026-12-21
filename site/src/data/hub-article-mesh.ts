@@ -473,6 +473,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "mnp-towa-wakariyasuku-tejun",
         label: "MNP とは わかりやすく 手順の手順",
       },
+      {
+        slug: "sim-keiyaku-fee-hikaku",
+        label: "格安SIM 契約 料金 比較",
+      },
     ],
   },
   hikari: {
