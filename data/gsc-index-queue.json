@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-22T04:38:31.861Z",
+  "updatedAt": "2026-12-22T05:24:13.383Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4719,6 +4719,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "sim-keiyaku-hitsuyo-shorui-junbi",
+      "url": "https://sim-hikari-guide.com/articles/sim-keiyaku-hitsuyo-shorui-junbi",
+      "mergedAt": "2026-12-22T05:24:13.382Z",
+      "indexed": false
     }
   ]
 }
