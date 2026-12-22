@@ -477,6 +477,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-keiyaku-fee-hikaku",
         label: "格安SIM 契約 料金 比較",
       },
+      {
+        slug: "sim-keiyaku-hitsuyo-shorui-junbi",
+        label: "格安SIM 契約 必要書類 準備の手順",
+      },
     ],
   },
   hikari: {
