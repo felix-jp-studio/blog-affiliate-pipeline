@@ -981,6 +981,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "hikari-router-tsunagaranai-fix",
         label: "光回線 ルーター 繋がらない 対処の原因と7…",
       },
+      {
+        slug: "hikari-aka-lamp-tenmetsu-genin",
+        label: "光回線 赤ランプ 点滅 原因の原因と7つの対処法",
+      },
     ],
   },
   cost: {
