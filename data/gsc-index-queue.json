@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-23T03:51:58.940Z",
+  "updatedAt": "2026-12-23T04:40:34.872Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4737,6 +4737,12 @@
         "indexed": false,
         "source": "api"
       }
+    },
+    {
+      "slug": "hikari-aka-lamp-tenmetsu-genin",
+      "url": "https://sim-hikari-guide.com/articles/hikari-aka-lamp-tenmetsu-genin",
+      "mergedAt": "2026-12-23T04:40:34.870Z",
+      "indexed": false
     }
   ]
 }
