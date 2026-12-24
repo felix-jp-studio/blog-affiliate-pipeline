@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-24T03:54:28.553Z",
+  "updatedAt": "2026-12-24T04:46:21.977Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4760,6 +4760,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-24T03:53:13.339Z"
+    },
+    {
+      "slug": "sim-iphone-sono-mama-hikaku",
+      "url": "https://sim-hikari-guide.com/articles/sim-iphone-sono-mama-hikaku",
+      "mergedAt": "2026-12-24T04:46:21.976Z",
+      "indexed": false
     }
   ]
 }
