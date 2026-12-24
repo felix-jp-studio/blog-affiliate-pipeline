@@ -481,6 +481,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-keiyaku-hitsuyo-shorui-junbi",
         label: "格安SIM 契約 必要書類 準備の手順",
       },
+      {
+        slug: "sim-iphone-sono-mama-hikaku",
+        label: "格安SIM iPhone そのまま 比較",
+      },
     ],
   },
   hikari: {
