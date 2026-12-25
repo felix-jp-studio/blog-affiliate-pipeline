@@ -485,6 +485,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "sim-iphone-sono-mama-hikaku",
         label: "格安SIM iPhone そのまま 比較",
       },
+      {
+        slug: "uq-mobile-norikae-tejun",
+        label: "UQモバイル 乗り換え 手順の手順",
+      },
     ],
   },
   hikari: {
