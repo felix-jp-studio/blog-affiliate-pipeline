@@ -993,6 +993,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "hikari-aka-lamp-tenmetsu-genin",
         label: "光回線 赤ランプ 点滅 原因の原因と7つの対処法",
       },
+      {
+        slug: "wimax-kengai-fix",
+        label: "WiMAX 圏外 対処の原因と7つの対処法",
+      },
     ],
   },
   cost: {
