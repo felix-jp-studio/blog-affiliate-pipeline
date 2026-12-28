@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-27T03:05:52.043Z",
+  "updatedAt": "2026-12-28T03:40:31.887Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -1195,10 +1195,10 @@
       "url": "https://sim-hikari-guide.com/articles/iijmio-kaituu-dekinai-fix",
       "mergedAt": "2026-08-09T04:28:39.421Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
+        "coverageState": "検出 - インデックス未登録",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2904,7 +2904,7 @@
       "url": "https://sim-hikari-guide.com/articles/ahamo-oomori-option-fuyou",
       "mergedAt": "2026-09-02T02:38:18.395Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2921,7 +2921,7 @@
       "url": "https://sim-hikari-guide.com/articles/senior-smartphone-sim-hikaku-2026",
       "mergedAt": "2026-09-03T02:45:37.364Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2938,10 +2938,10 @@
       "url": "https://sim-hikari-guide.com/articles/hikari-router-henkou-houhou",
       "mergedAt": "2026-09-05T02:43:33.575Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
+        "coverageState": "URL が Google に認識されていません",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2955,7 +2955,7 @@
       "url": "https://sim-hikari-guide.com/articles/au-tsushin-denki-set",
       "mergedAt": "2026-09-06T02:40:29.689Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2990,7 +2990,7 @@
       "url": "https://sim-hikari-guide.com/articles/wimax-norikae-tejun",
       "mergedAt": "2026-09-08T02:51:43.691Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-27T03:04:35.555Z",
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -3528,52 +3528,55 @@
       "slug": "sim-norikae-carrier-hikaku",
       "url": "https://sim-hikari-guide.com/articles/sim-norikae-carrier-hikaku",
       "mergedAt": "2026-10-08T04:16:24.320Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-10-15T02:04:34.530Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-23T18:20:11Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-28T03:39:16.492Z"
     },
     {
       "slug": "mnp-one-stop-tejun",
       "url": "https://sim-hikari-guide.com/articles/mnp-one-stop-tejun",
       "mergedAt": "2026-10-09T04:21:26.955Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-10-16T01:55:00.513Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-17T12:16:25Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-28T03:39:16.492Z"
     },
     {
       "slug": "wimax-speed-slow-kaizen",
       "url": "https://sim-hikari-guide.com/articles/wimax-speed-slow-kaizen",
       "mergedAt": "2026-10-10T04:05:32.280Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-10-17T01:49:45.639Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-23T12:02:45Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-28T03:39:16.492Z"
     },
     {
       "slug": "wimax-hikari-norikae-koteihi",
@@ -3615,18 +3618,19 @@
       "slug": "mnp-yoyaku-bangou-yukokigen-kakunin",
       "url": "https://sim-hikari-guide.com/articles/mnp-yoyaku-bangou-yukokigen-kakunin",
       "mergedAt": "2026-10-13T05:15:49.919Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-10-20T02:21:34.907Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-30T20:29:58Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-28T03:39:16.492Z"
     },
     {
       "slug": "home-router-tsunagaranai-fix",
