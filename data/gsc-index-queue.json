@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-28T04:35:01.546Z",
+  "updatedAt": "2026-12-29T05:07:20.095Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -1195,7 +1195,7 @@
       "url": "https://sim-hikari-guide.com/articles/iijmio-kaituu-dekinai-fix",
       "mergedAt": "2026-08-09T04:28:39.421Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2904,7 +2904,7 @@
       "url": "https://sim-hikari-guide.com/articles/ahamo-oomori-option-fuyou",
       "mergedAt": "2026-09-02T02:38:18.395Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2921,7 +2921,7 @@
       "url": "https://sim-hikari-guide.com/articles/senior-smartphone-sim-hikaku-2026",
       "mergedAt": "2026-09-03T02:45:37.364Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2938,10 +2938,10 @@
       "url": "https://sim-hikari-guide.com/articles/hikari-router-henkou-houhou",
       "mergedAt": "2026-09-05T02:43:33.575Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "URL が Google に認識されていません",
+        "coverageState": "検出 - インデックス未登録",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2955,7 +2955,7 @@
       "url": "https://sim-hikari-guide.com/articles/au-tsushin-denki-set",
       "mergedAt": "2026-09-06T02:40:29.689Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2990,7 +2990,7 @@
       "url": "https://sim-hikari-guide.com/articles/wimax-norikae-tejun",
       "mergedAt": "2026-09-08T02:51:43.691Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-28T03:39:16.492Z",
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -3978,52 +3978,55 @@
       "slug": "wimax-moushikomi-tejun",
       "url": "https://sim-hikari-guide.com/articles/wimax-moushikomi-tejun",
       "mergedAt": "2026-11-03T05:07:17.619Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-11-10T04:57:46.694Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-13T05:04:09Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-29T05:06:04.433Z"
     },
     {
       "slug": "sim-kaiyaku-ato-tsukaenai-fix",
       "url": "https://sim-hikari-guide.com/articles/sim-kaiyaku-ato-tsukaenai-fix",
       "mergedAt": "2026-11-04T04:41:13.283Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-11-11T03:26:23.314Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-24T16:45:40Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-29T05:06:04.433Z"
     },
     {
       "slug": "sim-kaiyaku-iyakukin-hikaku",
       "url": "https://sim-hikari-guide.com/articles/sim-kaiyaku-iyakukin-hikaku",
       "mergedAt": "2026-11-05T04:55:43.282Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-11-12T04:36:20.023Z",
+      "indexed": true,
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-12T08:45:26Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2026-12-29T05:06:04.433Z"
     },
     {
       "slug": "home-router-settei-houhou",
@@ -4832,7 +4835,19 @@
       "slug": "rakuten-mobile-sim-hikaku",
       "url": "https://sim-hikari-guide.com/articles/rakuten-mobile-sim-hikaku",
       "mergedAt": "2026-12-28T04:35:01.545Z",
-      "indexed": false
+      "indexed": true,
+      "lastInspectedAt": "2026-12-29T05:06:04.433Z",
+      "inspection": {
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-28T19:31:03Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
+        "source": "api"
+      },
+      "indexedAt": "2026-12-29T05:06:04.433Z"
     }
   ]
 }
