@@ -493,6 +493,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "rakuten-mobile-sim-hikaku",
         label: "楽天モバイル 格安SIM 比較",
       },
+      {
+        slug: "ymobile-norikae-tejun",
+        label: "ワイモバイル 乗り換え 手順の手順",
+      },
     ],
   },
   hikari: {
