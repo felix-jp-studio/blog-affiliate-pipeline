@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-29T05:07:20.095Z",
+  "updatedAt": "2026-12-29T05:47:57.461Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4848,6 +4848,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-29T05:06:04.433Z"
+    },
+    {
+      "slug": "ymobile-norikae-tejun",
+      "url": "https://sim-hikari-guide.com/articles/ymobile-norikae-tejun",
+      "mergedAt": "2026-12-29T05:47:57.460Z",
+      "indexed": false
     }
   ]
 }
