@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-30T03:57:17.768Z",
+  "updatedAt": "2026-12-30T04:48:38.842Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -4869,6 +4869,12 @@
         "source": "api"
       },
       "indexedAt": "2026-12-30T03:56:01.807Z"
+    },
+    {
+      "slug": "wimax-keiyaku-error-fix",
+      "url": "https://sim-hikari-guide.com/articles/wimax-keiyaku-error-fix",
+      "mergedAt": "2026-12-30T04:48:38.841Z",
+      "indexed": false
     }
   ]
 }
