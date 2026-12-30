@@ -1005,6 +1005,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "wimax-kengai-fix",
         label: "WiMAX 圏外 対処の原因と7つの対処法",
       },
+      {
+        slug: "wimax-keiyaku-error-fix",
+        label: "WiMAX 契約 エラー 対処の原因と7つの…",
+      },
     ],
   },
   cost: {
