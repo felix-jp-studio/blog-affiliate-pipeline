@@ -497,6 +497,10 @@ export const hubArticleMesh: Partial<Record<CategorySlug, HubArticleMesh>> = {
         slug: "ymobile-norikae-tejun",
         label: "ワイモバイル 乗り換え 手順の手順",
       },
+      {
+        slug: "sim-mnp-campaign-hikaku-2026",
+        label: "格安SIM MNP キャンペーン 比較 2026",
+      },
     ],
   },
   hikari: {
