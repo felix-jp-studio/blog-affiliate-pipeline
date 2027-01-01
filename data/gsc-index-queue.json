@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://sim-hikari-guide.com",
-  "updatedAt": "2026-12-31T04:53:24.553Z",
+  "updatedAt": "2027-01-01T04:21:12.326Z",
   "entries": [
     {
       "slug": "esim-norikae-sokujitsu",
@@ -1195,7 +1195,7 @@
       "url": "https://sim-hikari-guide.com/articles/iijmio-kaituu-dekinai-fix",
       "mergedAt": "2026-08-09T04:28:39.421Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2904,7 +2904,7 @@
       "url": "https://sim-hikari-guide.com/articles/ahamo-oomori-option-fuyou",
       "mergedAt": "2026-09-02T02:38:18.395Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2921,10 +2921,10 @@
       "url": "https://sim-hikari-guide.com/articles/senior-smartphone-sim-hikaku-2026",
       "mergedAt": "2026-09-03T02:45:37.364Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
+        "coverageState": "URL が Google に認識されていません",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2938,7 +2938,7 @@
       "url": "https://sim-hikari-guide.com/articles/hikari-router-henkou-houhou",
       "mergedAt": "2026-09-05T02:43:33.575Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -2955,10 +2955,10 @@
       "url": "https://sim-hikari-guide.com/articles/au-tsushin-denki-set",
       "mergedAt": "2026-09-06T02:40:29.689Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
+        "coverageState": "URL が Google に認識されていません",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2990,7 +2990,7 @@
       "url": "https://sim-hikari-guide.com/articles/wimax-norikae-tejun",
       "mergedAt": "2026-09-08T02:51:43.691Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -4321,10 +4321,10 @@
       "url": "https://sim-hikari-guide.com/articles/nuro-hikari-au-denki-setwari",
       "mergedAt": "2026-11-22T04:52:13.024Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
+        "coverageState": "URL が Google に認識されていません",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": null,
         "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -4499,18 +4499,19 @@
       "slug": "ahamo-linemo-uq-hikaku",
       "url": "https://sim-hikari-guide.com/articles/ahamo-linemo-uq-hikaku",
       "mergedAt": "2026-12-03T23:33:20.732Z",
-      "indexed": false,
-      "lastInspectedAt": "2026-12-10T11:47:33.875Z",
+      "indexed": true,
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
-        "verdict": "NEUTRAL",
-        "coverageState": "検出 - インデックス未登録",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": null,
-        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexed": false,
+        "verdict": "PASS",
+        "coverageState": "送信して登録されました",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-24T21:22:18Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "indexed": true,
         "source": "api"
-      }
+      },
+      "indexedAt": "2027-01-01T04:19:40.839Z"
     },
     {
       "slug": "hikari-kouji-nagare-junbi",
@@ -4877,7 +4878,7 @@
       "url": "https://sim-hikari-guide.com/articles/wimax-keiyaku-error-fix",
       "mergedAt": "2026-12-30T04:48:38.841Z",
       "indexed": false,
-      "lastInspectedAt": "2026-12-31T04:03:26.871Z",
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
       "inspection": {
         "verdict": "NEUTRAL",
         "coverageState": "検出 - インデックス未登録",
@@ -4893,7 +4894,18 @@
       "slug": "sim-mnp-campaign-hikaku-2026",
       "url": "https://sim-hikari-guide.com/articles/sim-mnp-campaign-hikaku-2026",
       "mergedAt": "2026-12-31T04:53:24.552Z",
-      "indexed": false
+      "indexed": false,
+      "lastInspectedAt": "2027-01-01T04:19:40.839Z",
+      "inspection": {
+        "verdict": "NEUTRAL",
+        "coverageState": "URL が Google に認識されていません",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexed": false,
+        "source": "api"
+      }
     }
   ]
 }
